@@ -1,0 +1,20 @@
+{
+  "name": "supabase-schema",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "node --env-file=.env --test tests/**/*.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.111.0",
+    "pg": "^8.22.0"
+  }
+}
